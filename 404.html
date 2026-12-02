@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bryan Peñaloza — Portafolio</title>
+  <!-- Links viejos (p. ej. /img/…) se llevan a la misma ruta dentro de /portafolio/ -->
+  <script>
+    var ruta = location.pathname;
+    location.replace(ruta.indexOf("/portafolio") === 0 ? "/portafolio/" : "/portafolio" + ruta + location.search + location.hash);
+  </script>
+  <style>
+    html, body { height: 100%; margin: 0; background: #0b0b0f; color: #cfc8e6; font: 15px/1.5 system-ui, sans-serif; }
+    body { display: grid; place-items: center; }
+    a { color: #c9b3ff; }
+  </style>
+</head>
+<body>
+  <p>Mi portafolio está en <a href="https://bryanpenaloza.github.io/portafolio/">bryanpenaloza.github.io/portafolio</a></p>
+</body>
+</html>
